@@ -1,0 +1,5 @@
+#removing elements by index
+del nums(0)
+print(nums)            
+
+  

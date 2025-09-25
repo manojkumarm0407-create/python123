@@ -1,0 +1,3 @@
+#insert at specific index
+nums.insert(1,10)
+print(nums)

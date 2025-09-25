@@ -1,0 +1,3 @@
+#removing elements
+nums.remove(10)
+print(nums)
